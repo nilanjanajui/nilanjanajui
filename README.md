@@ -1,3 +1,5 @@
+
+
 <div align="center">
 
 <table>
@@ -6,7 +8,7 @@
 <img src="./nilanjana-ascii.svg" width="450" alt="ASCII portrait" />
 </td>
 <td valign="top">
-<img src="./info-card.svg" width="490" alt="Experience, stack, highlights" />
+<img src="./info-card.svg" width="490" alt="Profile information" />
 </td>
 </tr>
 </table>
@@ -28,22 +30,47 @@
 # 👩‍💻 About Me
 
 <div align="center">
-<img src="./about-me-terminal-card-v3.svg" width="900" alt="About me" />
+
+```text
+┌────────────────────────────── NILANJANA DAS JUI ──────────────────────────────┐
+│                                                                               │
+│  $ whoami                                                                     │
+│  Nilanjana Das Jui                                                           │
+│  Computer Science and Engineering Student                                    │
+│                                                                               │
+│  $ education                                                                  │
+│  University of Chittagong, Bangladesh                                        │
+│  BSc in Computer Science and Engineering                                    │
+│  Currently in 7th Semester                                                   │
+│                                                                               │
+│  $ interests                                                                  │
+│  Software Development | Problem Solving                                      │
+│  Building practical applications and software solutions                      │
+│                                                                               │
+│  $ development                                                                │
+│  Frontend Development                                                        │
+│  Full-Stack Web Development                                                  │
+│  Database-Driven Applications                                                │
+│                                                                               │
+│  $ technologies                                                               │
+│  JavaScript | TypeScript | React | Next.js                                   │
+│  Node.js | Express.js | MongoDB                                              │
+│                                                                               │
+│  $ achievement                                                                │
+│  Global Nominee                                                              │
+│  NASA Space Apps Challenge 2026                                              │
+│                                                                               │
+│  $ research                                                                   │
+│  Exploring NLP and Human-Centered Computing                                  │
+│                                                                               │
+│  $ current_status                                                             │
+│  Learning. Building. Exploring. Improving.                                   │
+│                                                                               │
+│  $ _                                                                          │
+└───────────────────────────────────────────────────────────────────────────────┘
+```
+
 </div>
-
-I'm **Nilanjana Das Jui**, a 7th-semester Computer Science and Engineering student at the **University of Chittagong, Bangladesh**.
-
-I'm a web developer interested in building practical, full-stack applications that solve real-world problems. My experience primarily involves React, Next.js, Node.js, Express.js, and database-driven application development.
-
-I enjoy working across the frontend and backend, designing application workflows, implementing authentication and authorization, and developing functional software products.
-
-I'm also exploring research opportunities in computer science, particularly at the intersection of practical software development and research-oriented problem solving.
-
-- 🎓 **Education:** BSc in Computer Science and Engineering, University of Chittagong
-- 💻 **Focus:** Frontend and Full-Stack Web Development
-- 🌱 **Currently Learning:** Backend architecture, system design, and advanced application development
-- 🏆 **Achievement:** Global Nominee, NASA Space Apps Challenge 2026
-- 🔬 **Exploring:** Research opportunities in NLP and Human-Centered Computing
 
 ---
 
@@ -56,7 +83,7 @@ I'm also exploring research opportunities in computer science, particularly at t
 | 🌐 Web Development | React, Next.js, responsive interfaces |
 | ⚙️ Backend Development | Node.js, Express.js, REST APIs |
 | 🔐 Application Security | Authentication, authorization, protected workflows |
-| 🗄️ Databases | MongoDB, MySQL, relational database design |
+| 🗄️ Databases | MongoDB, MySQL, Oracle, relational database design |
 | 🧠 Problem Solving | Data structures, algorithms, programming fundamentals |
 | 🏗️ Software Design | Modular architecture and application design |
 | 📊 Data-Driven Applications | Data processing, visualization, and interactive systems |
@@ -71,38 +98,26 @@ I'm also exploring research opportunities in computer science, particularly at t
 
 ### 💻 Languages
 
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+<img src="https://skillicons.dev/icons?i=cpp,java,python,js,ts" />
 
 ### 🌐 Frontend
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![DaisyUI](https://img.shields.io/badge/DaisyUI-1AD1A5?style=for-the-badge&logo=daisyui&logoColor=white)
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind" />
 
 ### ⚙️ Backend & Authentication
 
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
-![Better Auth](https://img.shields.io/badge/Better_Auth-000000?style=for-the-badge)
+<img src="https://skillicons.dev/icons?i=nodejs,express" />
+<br>
+<img src="https://img.shields.io/badge/Better%20Auth-333333?style=for-the-badge" />
 
 ### 🗄️ Databases
 
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+<img src="https://skillicons.dev/icons?i=mongodb,mysql" />
+<img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
 
 ### 🔧 Tools & Platforms
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel" />
 
 </div>
 
@@ -114,11 +129,10 @@ I'm also exploring research opportunities in computer science, particularly at t
 
 **Full-Stack Property Rental Marketplace**
 
-**Tech:** `Next.js` `React` `MongoDB` `Better Auth` `Stripe` `Tailwind CSS`
+`Next.js` `React` `MongoDB` `Better Auth` `Stripe` `Tailwind CSS`
 
-A full-stack property rental platform featuring separate workflows for Tenants, Property Owners, and Administrators.
+A full-stack property rental platform with separate workflows for Tenants, Property Owners, and Administrators.
 
-**Highlights**
 - Role-based dashboards and access control
 - Property listing and management
 - Tenant booking workflows
@@ -134,14 +148,13 @@ A full-stack property rental platform featuring separate workflows for Tenants, 
 
 **Disaster Relief Coordination Platform**
 
-**Tech:** `Next.js` `TypeScript` `Better Auth` `Tailwind CSS`
+`Next.js` `TypeScript` `Better Auth` `Tailwind CSS`
 
-A disaster relief coordination platform designed to connect volunteers with rescue missions through structured workflows and role-based functionality.
+A disaster relief coordination platform designed to connect volunteers with rescue missions through structured workflows.
 
-**Highlights**
-- Volunteer and mission workflows
+- Volunteer and mission management
 - Role-based access control
-- Mission management
+- Mission coordination workflows
 - Responsive dashboard interfaces
 - Authentication and protected functionality
 
@@ -149,108 +162,7 @@ A disaster relief coordination platform designed to connect volunteers with resc
 
 ---
 
-### 🚗 DriveFleet
-
-**Car Rental Management Platform**
-
-**Tech:** `Next.js` `MongoDB` `Better Auth` `Tailwind CSS`
-
-A full-stack car rental application focused on vehicle discovery, booking management, authentication, and vehicle administration.
-
-**Highlights**
-- Email and Google authentication
-- Vehicle management
-- Search and filtering
-- Booking management
-- MongoDB-based data handling
-- Responsive dashboards
-
-[**Live Demo →**](https://drivefleet-client-sigma.vercel.app)
-
----
-
-### 🗺️ CU GIS Lab
-
-**University Campus Geographic Information System**
-
-**Tech:** `React` `Vite` `Leaflet` `Node.js` `Express.js` `MongoDB`
-
-A web-based GIS application developed collaboratively to provide interactive geographic information about the Faculty of Science area at the University of Chittagong.
-
-**Highlights**
-- Interactive map visualization
-- Geographic data representation
-- Location-based information
-- Full-stack application development
-- Collaborative development with a four-member team
-
-[**Live Demo →**](https://webgis-drab.vercel.app)
-
----
-
-### 🔥 PyroSync
-
-**MODIS and VIIRS Active Fire Data Harmonization**
-
-**Recognition:** NASA Space Apps Challenge 2026 — Global Nominee
-
-**Tech:** `Python` `Data Processing` `Geospatial Analysis` `Data Visualization`
-
-A data-driven project developed for the NASA Space Apps Challenge to harmonize historical MODIS and VIIRS active-fire observations and estimate VIIRS-equivalent detection records.
-
-**Highlights**
-- Historical satellite fire-data harmonization
-- 10 km spatial grid-based analysis
-- Monthly and seasonal comparisons
-- Interactive geographic visualization
-- Burn calendar and CSV data export
-- Estimation of historical detection records
-
-**Achievement:** Selected as a Global Nominee among projects submitted to the NASA Space Apps Challenge 2026.
-
-[**Live Project →**](https://lnkd.in/gj6EbKKM)
-
----
-
-### 🌙 NightSafe
-
-**Women’s Safety Wearable and Emergency Alert System**
-
-**Tech:** `Raspberry Pi 5` `Python` `Whisper` `BanglaBERT` `Next.js` `Express.js` `MongoDB`
-
-An academic capstone project focused on developing a wearable safety system that detects potential distress situations and facilitates emergency alerts.
-
-**Highlights**
-- Bangla speech-based distress detection
-- NLP-based text classification
-- GPS-based location tracking
-- Heart-rate monitoring
-- Emergency notification system
-- Web-based monitoring interface
-
----
-
-### 🗄️ Database Design Studio
-
-**Interactive Database Design & Schema Tool**
-
-**Tech:** `Flask` `React` `Python`
-
-A tool for processing structured datasets and assisting with database schema design and normalization.
-
-**Highlights**
-- Dataset processing
-- Schema generation
-- Database normalization workflow
-- Interactive schema visualization
-
-[**Live Demo →**](https://database-design-studio.netlify.app)
-
----
-
 # 📚 Currently Building & Learning
-
-I'm currently focusing on strengthening my software development and computer science foundations.
 
 - Full-stack application architecture
 - Backend API design and development
@@ -304,9 +216,7 @@ I'm currently focusing on strengthening my software development and computer sci
 <div align="center">
 
 <a href="https://nilanjana-jui-portfolio.netlify.app/">
-
 <img src="https://img.shields.io/badge/Portfolio-Visit%20My%20Portfolio-black?style=for-the-badge&logo=vercel" alt="Visit portfolio" />
-
 </a>
 
 </div>
@@ -344,3 +254,4 @@ I'm currently focusing on strengthening my software development and computer sci
 **Building, learning, and turning ideas into software.**
 
 </div>
+
