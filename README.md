@@ -157,17 +157,18 @@ A wearable-based safety system designed to detect distress situations using Bang
 
 ---
 
-# 📚 Currently Building & Learning
 
-I'm currently deepening my skills in:
 
-- Full-stack application architecture
-- Backend API design
-- Database design and optimization
-- Authentication and authorization
-- System design
-- Data structures and algorithms
-- Building software around real-world problems
+# 📚 Currently Exploring & Working On
+
+- Building scalable full-stack applications with Next.js and Node.js
+- Exploring AI-powered applications and intelligent systems
+- Learning NLP and Human-Centered Computing
+- Strengthening foundations in data structures and algorithms
+- Exploring research opportunities that combine practical implementation with academic value
+- Improving software architecture, database design, and problem-solving skills
+
+
 
 ---
 
