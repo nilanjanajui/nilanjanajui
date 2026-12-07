@@ -93,15 +93,106 @@
 ---
 
 
+<h2 align="center">Featured Projects</h2>
 
-# 🚀 Featured Projects
-
-| Project | Overview & Highlights | Links |
-|---|---|---|
-| 🔥 **PyroSync** | **MODIS–VIIRS Active Fire Data Harmonization**<br><br> `Python` `Data Analysis` `Geospatial Visualization`<br><br>Harmonizes historical MODIS and VIIRS active-fire observations to estimate VIIRS-equivalent detection records.<br><br>• Historical data analysis (2000–2021)<br>• 10 km grid-based spatial harmonization<br>• Monthly and location-based visualization<br>• Interactive exploration and CSV export<br><br>**Achievement:** NASA Space Apps Challenge 2026 — Global Nominee | [**Project Demo →**](https://lnkd.in/gj6EbKKM) |
-| 🚨 **RescueLink** | **Disaster Relief Coordination Platform**<br><br>`Next.js` `TypeScript` `Better Auth` `Tailwind CSS`<br><br>A platform that coordinates disaster relief missions and connects volunteers with relief efforts.<br><br>• Volunteer and mission workflows<br>• Role-based access control<br>• Mission management<br>• Responsive dashboards | [**Live Demo →**](https://rescuelink-client.vercel.app) |
-| 🏙️ **UrbanNest** | **Full-Stack Property Rental Marketplace**<br><br>`Next.js` `React` `MongoDB` `Better Auth` `Stripe` `Tailwind CSS`<br><br>A property rental platform with separate Tenant, Owner, and Admin workflows.<br><br>• Role-based dashboards<br>• Property listing and management<br>• Booking workflow<br>• Stripe payment integration<br>• Revenue analytics<br>• Authentication and protected routes | [**Live Demo →**](https://urbannest-property-rental-client.vercel.app) |
-
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">PyroSync</h3>
+      <p align="center">
+        <strong>MODIS–VIIRS Active Fire Data Harmonization</strong>
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/Data_Analysis-4B5563?style=flat-square" />
+        <img src="https://img.shields.io/badge/Geospatial-0D9488?style=flat-square" />
+      </p>
+      <p>
+        Harmonizes historical MODIS and VIIRS active-fire observations
+        to estimate VIIRS-equivalent detection records.
+      </p>
+      <ul>
+        <li>Historical analysis covering 2000–2021</li>
+        <li>10 km grid-based spatial harmonization</li>
+        <li>Monthly and location-based visualization</li>
+        <li>CSV data export</li>
+      </ul>
+      <p align="center">
+        <strong>NASA Space Apps Challenge 2026 - Global Nominee</strong>
+      </p>
+      <p align="center">
+        <a href="https://lnkd.in/gj6EbKKM">Explore Project</a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">UrbanNest</h3>
+      <p align="center">
+        <strong>Full-Stack Property Rental Marketplace</strong>
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" />
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+        <img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" />
+      </p>
+      <p>
+        A property rental platform with dedicated Tenant, Owner,
+        and Admin workflows.
+      </p>
+      <ul>
+        <li>Role-based dashboards and access control</li>
+        <li>Property listing and management</li>
+        <li>Booking and payment workflows</li>
+        <li>Stripe integration and revenue analytics</li>
+      </ul>
+      <p align="center">
+        <a href="https://urbannest-property-rental-client.vercel.app">Live Demo</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">RescueLink</h3>
+      <p align="center">
+        <strong>Disaster Relief Coordination Platform</strong>
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+        <img src="https://img.shields.io/badge/Better_Auth-333333?style=flat-square" />
+        <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+      </p>
+      <p>
+        A platform designed to coordinate volunteers and manage
+        disaster relief missions.
+      </p>
+      <ul>
+        <li>Volunteer and mission coordination</li>
+        <li>Role-based access control</li>
+        <li>Mission management workflows</li>
+        <li>Responsive dashboards</li>
+      </ul>
+      <p align="center">
+        <a href="https://rescuelink-client.vercel.app">Live Demo</a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">More Projects</h3>
+      <p align="center">
+        <strong>Explore my other work</strong>
+      </p>
+      <p align="center">
+        Browse my repositories for more experiments,
+        applications, and development projects.
+      </p>
+      <p align="center">
+        <a href="https://github.com/nilanjanajui?tab=repositories">
+          View All Repositories →
+        </a>
+      </p>
+    </td>
+  </tr>
+</table>
 
 
 
