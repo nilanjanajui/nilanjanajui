@@ -96,63 +96,56 @@
 
 ### 🔥 PyroSync
 
-**MODIS–VIIRS Active Fire Data Harmonization Platform**
+**MODIS–VIIRS Active Fire Data Harmonization**
 
-**Tech:** `Python` `Geospatial Data Processing` `Data Visualization` `MODIS` `VIIRS`
+**Tech:** `Python` `Data Analysis` `Geospatial Visualization`
 
-A data-driven platform developed for NASA Space Apps Challenge 2026 to harmonize historical MODIS and VIIRS active-fire observations and estimate VIIRS-equivalent detection records.
+A data-driven platform that harmonizes historical MODIS and VIIRS active-fire detections to estimate VIIRS-equivalent detection records.
 
 **Highlights**
-- Harmonization of MODIS and VIIRS satellite observations
-- Historical fire-detection data analysis (2000–2021)
-- 10 km spatial grid-based analysis
+- Historical fire detection analysis (2000–2021)
+- 10 km grid-based spatial harmonization
 - Monthly and location-based visualization
-- Estimated detection trends for pre-VIIRS periods
-- Interactive exploration and CSV export
+- CSV data export
+- Selected as a NASA Space Apps Challenge 2026 Global Nominee
 
-**Achievement:** NASA Space Apps Challenge 2026 — Global Nominee
-
-[**Project →**](https://lnkd.in/gj6EbKKM)
+[**Live Demo**](https://lnkd.in/gj6EbKKM)
 
 ---
 
-### 🛟 RescueLink
+### 🚨 RescueLink
 
 **Disaster Relief Coordination Platform**
 
 **Tech:** `Next.js` `TypeScript` `Better Auth` `Tailwind CSS`
 
-A platform designed to coordinate volunteers and active rescue missions through structured role-based workflows.
+A platform that coordinates disaster relief missions and connects volunteers with relief efforts.
 
 **Highlights**
 - Volunteer and mission workflows
-- Role-based access
+- Role-based access control
 - Mission management
-- Responsive dashboard interfaces
-- Authentication and protected functionality
+- Responsive dashboards
 
-[**Live Demo →**](https://rescuelink-client.vercel.app)
+[**Live Demo**](https://rescuelink-client.vercel.app)
 
 ---
 
-### 🛡️ NightSafe
+### 🏙️ UrbanNest
 
-**Intelligent Women's Safety Wearable & Emergency Alert System**
+**Full-Stack Property Rental Marketplace**
 
-**Tech:** `Raspberry Pi 5` `Python` `Faster-Whisper` `BanglaBERT` `Next.js` `Express.js` `MongoDB` `Socket.IO`
+**Tech:** `Next.js` `React` `MongoDB` `Better Auth` `Stripe` `Tailwind CSS`
 
-A wearable-based safety system designed to detect distress situations using Bangla speech analysis and contextual signals, then trigger emergency alerts with location information.
+A property rental platform with separate Tenant, Owner, and Admin workflows.
 
 **Highlights**
-- Bangla speech recognition using Faster-Whisper
-- Two-stage BanglaBERT-based distress detection
-- GPS and heart-rate monitoring
-- Emergency alert and location sharing
-- Real-time communication through Socket.IO
-- Web-based monitoring interface
-
-**Academic Project:** 6th Semester Capstone
-
+- Role-based dashboards
+- Property listing and management
+- Booking workflow
+- Stripe payment integration
+- Revenue analytics
+- Authentication and protected routes
 
 
 ---
