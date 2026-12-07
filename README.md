@@ -94,10 +94,6 @@
 
 # 🚀 Featured Projects
 
-
-
-# 🚀 Featured Projects
-
 ### 🔥 PyroSync
 
 **MODIS–VIIRS Active Fire Data Harmonization Platform**
