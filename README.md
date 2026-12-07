@@ -94,23 +94,29 @@
 
 # 🚀 Featured Projects
 
-### 🏙️ UrbanNest
 
-**Full-Stack Property Rental Marketplace**
 
-**Tech:** `Next.js` `React` `MongoDB` `Better Auth` `Stripe` `Tailwind CSS`
+# 🚀 Featured Projects
 
-A property rental platform with separate Tenant, Owner, and Admin workflows.
+### 🔥 PyroSync
+
+**MODIS–VIIRS Active Fire Data Harmonization Platform**
+
+**Tech:** `Python` `Geospatial Data Processing` `Data Visualization` `MODIS` `VIIRS`
+
+A data-driven platform developed for NASA Space Apps Challenge 2026 to harmonize historical MODIS and VIIRS active-fire observations and estimate VIIRS-equivalent detection records.
 
 **Highlights**
-- Role-based dashboards
-- Property listing and management
-- Booking workflow
-- Stripe payment integration
-- Revenue analytics
-- Authentication and protected routes
+- Harmonization of MODIS and VIIRS satellite observations
+- Historical fire-detection data analysis (2000–2021)
+- 10 km spatial grid-based analysis
+- Monthly and location-based visualization
+- Estimated detection trends for pre-VIIRS periods
+- Interactive exploration and CSV export
 
-[**Live Demo →**](https://urbannest-property-rental-client.vercel.app)
+**Achievement:** NASA Space Apps Challenge 2026 — Global Nominee
+
+[**Project →**](https://lnkd.in/gj6EbKKM)
 
 ---
 
@@ -133,41 +139,25 @@ A platform designed to coordinate volunteers and active rescue missions through 
 
 ---
 
-### 🚗 DriveFleet
+### 🛡️ NightSafe
 
-**Car Rental Management Platform**
+**Intelligent Women's Safety Wearable & Emergency Alert System**
 
-**Tech:** `Next.js` `MongoDB` `Better Auth` `Tailwind CSS`
+**Tech:** `Raspberry Pi 5` `Python` `Faster-Whisper` `BanglaBERT` `Next.js` `Express.js` `MongoDB` `Socket.IO`
 
-A full-stack car rental application focused on vehicle discovery, booking, authentication, and management workflows.
-
-**Highlights**
-- Email and Google authentication
-- Vehicle management
-- Search and filtering
-- Booking management
-- MongoDB-based data handling
-- Responsive dashboards
-
-[**Live Demo →**](https://drivefleet-client-sigma.vercel.app)
-
----
-
-### 🗄️ Database Design Studio
-
-**Interactive Database Design & Schema Tool**
-
-**Tech:** `Flask` `React` `Python`
-
-A tool for processing structured datasets and assisting with database schema design and normalization.
+A wearable-based safety system designed to detect distress situations using Bangla speech analysis and contextual signals, then trigger emergency alerts with location information.
 
 **Highlights**
-- Dataset processing
-- Schema generation
-- Database normalization workflow
-- Interactive schema visualization
+- Bangla speech recognition using Faster-Whisper
+- Two-stage BanglaBERT-based distress detection
+- GPS and heart-rate monitoring
+- Emergency alert and location sharing
+- Real-time communication through Socket.IO
+- Web-based monitoring interface
 
-[**Live Demo →**](https://database-design-studio.netlify.app)
+**Academic Project:** 6th Semester Capstone
+
+
 
 ---
 
