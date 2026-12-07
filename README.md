@@ -92,60 +92,17 @@
 
 ---
 
+
+
 # 🚀 Featured Projects
 
-### 🔥 PyroSync
+| Project | Overview & Highlights | Links |
+|---|---|---|
+| 🔥 **PyroSync** | **MODIS–VIIRS Active Fire Data Harmonization**<br><br> `Python` `Data Analysis` `Geospatial Visualization`<br><br>Harmonizes historical MODIS and VIIRS active-fire observations to estimate VIIRS-equivalent detection records.<br><br>• Historical data analysis (2000–2021)<br>• 10 km grid-based spatial harmonization<br>• Monthly and location-based visualization<br>• Interactive exploration and CSV export<br><br>**Achievement:** NASA Space Apps Challenge 2026 — Global Nominee | [**Project Demo →**](https://lnkd.in/gj6EbKKM) |
+| 🚨 **RescueLink** | **Disaster Relief Coordination Platform**<br><br>`Next.js` `TypeScript` `Better Auth` `Tailwind CSS`<br><br>A platform that coordinates disaster relief missions and connects volunteers with relief efforts.<br><br>• Volunteer and mission workflows<br>• Role-based access control<br>• Mission management<br>• Responsive dashboards | [**Live Demo →**](https://rescuelink-client.vercel.app) |
+| 🏙️ **UrbanNest** | **Full-Stack Property Rental Marketplace**<br><br>`Next.js` `React` `MongoDB` `Better Auth` `Stripe` `Tailwind CSS`<br><br>A property rental platform with separate Tenant, Owner, and Admin workflows.<br><br>• Role-based dashboards<br>• Property listing and management<br>• Booking workflow<br>• Stripe payment integration<br>• Revenue analytics<br>• Authentication and protected routes | [**Live Demo →**](https://urbannest-property-rental-client.vercel.app) |
 
-**MODIS–VIIRS Active Fire Data Harmonization**
 
-**Tech:** `Python` `Data Analysis` `Geospatial Visualization`
-
-A data-driven platform that harmonizes historical MODIS and VIIRS active-fire detections to estimate VIIRS-equivalent detection records.
-
-**Highlights**
-- Historical fire detection analysis (2000–2021)
-- 10 km grid-based spatial harmonization
-- Monthly and location-based visualization
-- CSV data export
-- Selected as a NASA Space Apps Challenge 2026 Global Nominee
-
-[**Live Demo**](https://lnkd.in/gj6EbKKM)
-
----
-
-### 🚨 RescueLink
-
-**Disaster Relief Coordination Platform**
-
-**Tech:** `Next.js` `TypeScript` `Better Auth` `Tailwind CSS`
-
-A platform that coordinates disaster relief missions and connects volunteers with relief efforts.
-
-**Highlights**
-- Volunteer and mission workflows
-- Role-based access control
-- Mission management
-- Responsive dashboards
-
-[**Live Demo**](https://rescuelink-client.vercel.app)
-
----
-
-### 🏙️ UrbanNest
-
-**Full-Stack Property Rental Marketplace**
-
-**Tech:** `Next.js` `React` `MongoDB` `Better Auth` `Stripe` `Tailwind CSS`
-
-A property rental platform with separate Tenant, Owner, and Admin workflows.
-
-**Highlights**
-- Role-based dashboards
-- Property listing and management
-- Booking workflow
-- Stripe payment integration
-- Revenue analytics
-- Authentication and protected routes
 
 
 ---
